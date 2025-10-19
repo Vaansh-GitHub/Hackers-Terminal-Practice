@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 5px;
+            padding: 0;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 16px;
+            color: white;
+            user-select: none;
+        }
+
+        .but {
+            width: max-content;
+            font-size: 30px;
+            background-color: black;
+            color: white;
+            margin: 100px auto;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: green;
+        }
+
+        .container p {
+            display: inline-block;
+        }
+
+        @keyframes dance {
+            from {
+                transform: translateY(-3px);
+            }
+
+            to {
+                transform: translateY(3px);
+            }
+
+        }
+
+        .ellipses1 {
+            animation: dance 0.8s ease-in-out infinite alternate;
+        }
+
+        .ellipses2 {
+            animation: dance 0.8s ease-in-out 0.2s infinite alternate;
+        }
+
+        .ellipses3 {
+            animation: dance 0.8s ease-in-out 0.4s infinite alternate;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <div>
+            <p class="content">Hacking Your System</p>
+            <p class="ellipses1">.</p>
+            <p class="ellipses2">.</p>
+            <p class="ellipses3">.</p>
+        </div> -->
+    </div>
+    <div class="but">Click Me!</div>
+    <script src="HackersTerminal.js"></script>
+</body>
+
+</html>
